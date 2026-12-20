@@ -1,0 +1,1126 @@
+{
+  "generated_at": "2026-12-20T13:19:25.936833+09:00",
+  "today": "2026-12-20",
+  "deploy_url": "https://koreansumilim.github.io/moving-cost-calc/",
+  "passed": 180,
+  "failed": 0,
+  "total": 180,
+  "metrics": {
+    "desktop_landing": {
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "innerWidth": 1280,
+      "offenders": []
+    },
+    "desktop_faq_open": {
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "innerWidth": 1280,
+      "offenders": []
+    },
+    "mobile_landing": {
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": []
+    },
+    "mobile_faq_open": {
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": []
+    },
+    "mobile_wolse": {
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": []
+    },
+    "console_errors": [],
+    "page_errors": [],
+    "external_requests": [],
+    "failed_requests": []
+  },
+  "results": [
+    {
+      "id": "static.files",
+      "name": "index.html·styles.css·app.js·config.js·robots.txt·sitemap.xml·.nojekyll 존재",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.title",
+      "name": "title에 이사 복비·전월세·중개보수 키워드 포함",
+      "ok": true,
+      "detail": "이사 복비·전월세 비용 계산기 | 부동산 중개보수 상한 계산 (매매·전세·월세)"
+    },
+    {
+      "id": "seo.description",
+      "name": "meta description 80~240자 + 중개보수·환산보증금·부가세 포함",
+      "ok": true,
+      "detail": "166자"
+    },
+    {
+      "id": "seo.robots",
+      "name": "robots.txt 200 · Allow + Sitemap 절대 URL",
+      "ok": true,
+      "detail": "User-agent: * / Allow: / / Sitemap: https://koreansumilim.github.io/moving-cost-calc/sitemap.xml"
+    },
+    {
+      "id": "seo.sitemap",
+      "name": "sitemap.xml 200 · 유효 XML · loc = 배포 URL",
+      "ok": true,
+      "detail": "['https://koreansumilim.github.io/moving-cost-calc/']"
+    },
+    {
+      "id": "seo.canonical",
+      "name": "canonical = 배포 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.og",
+      "name": "OG·twitter·robots·viewport 메타 완비",
+      "ok": true,
+      "detail": "11항목"
+    },
+    {
+      "id": "seo.jsonld.faq",
+      "name": "JSON-LD FAQPage 유효 · 10문항 이상 · 답변 40자↑",
+      "ok": true,
+      "detail": "10문항"
+    },
+    {
+      "id": "seo.jsonld.app",
+      "name": "JSON-LD WebApplication 유효 · url = 배포 URL · 무료 Offer",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/moving-cost-calc/"
+    },
+    {
+      "id": "source.law",
+      "name": "국가법령정보센터 공인중개사법 시행규칙 링크",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "source.molit",
+      "name": "국토교통부 전자계약시스템 중개보수 요율표 링크",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "source.seoul",
+      "name": "서울시 부동산 중개보수 안내 링크",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "source.easylaw",
+      "name": "법제처 찾기쉬운 생활법령정보 링크",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "legal.disclaimer",
+      "name": "하단 참고용 모의계산 면책 문구 존재",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "static.no_external_scripts",
+      "name": "외부 CDN 스크립트·스타일·폰트 없음 (자체 파일만)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "config.siteUrl",
+      "name": "config.js siteUrl = 배포 URL",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/moving-cost-calc/"
+    },
+    {
+      "id": "config.paidKit",
+      "name": "config.js paidKit 활성 · AI 부수익 진단기 URL · rel=noopener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "config.coupang",
+      "name": "config.js coupangBanner 기본 enabled:false · 공식 대가성 문구 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.title",
+      "name": "페이지 title·h1 렌더",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.one_h1",
+      "name": "h1 태그 1개",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.default",
+      "name": "기본값: 매매 8.5억 · 일반과세 10% → 340만원 (data-won=3400000)",
+      "ok": true,
+      "detail": "340만원"
+    },
+    {
+      "id": "load.default_badges",
+      "name": "기본 결과 배지: 매매·교환 / 2억~9억 미만 / 0.4% / 한도액 없음 / 부가세 10% 별도",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.default_rows",
+      "name": "기본 계산 내역: 산출식 850,000,000원 × 0.4% = 3,400,000원 · 상한 340만원 · 부가세 34만원 · 합계 374만원 · 양쪽 680만원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "load.highlight",
+      "name": "요율표에서 현재 구간(매매 2억~9억 미만) 강조",
+      "ok": true,
+      "detail": "sale-2"
+    },
+    {
+      "id": "load.highlight_count",
+      "name": "강조 행은 정확히 1개",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "design.hero_summary",
+      "name": "히어로 요약 타일 4개 (매매·임대차·월세 환산·부가세) · 링크 연결",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "design.segment_cards",
+      "name": "매매·전세·월세 세그먼트 카드 3개 (살구·세이지·로즈 톤 · 요율 요약 포함)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "design.structure",
+      "name": "구조: 히어로 요약 → 세그먼트 카드 계산기 → 이사 체크리스트 2단 그리드 → 보조 도구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "design.checklist_2col",
+      "name": "데스크톱 체크리스트 2단 그리드",
+      "ok": true,
+      "detail": "columns=2"
+    },
+    {
+      "id": "design.pastel",
+      "name": "파스텔 멀티컬러(살구·세이지·로즈·소프트블루) 그라디언트 카드 적용",
+      "ok": true,
+      "detail": "body=rgb(252, 250, 246)"
+    },
+    {
+      "id": "rates.sale_table",
+      "name": "매매·교환 요율표 6구간 값 공식 별표 1과 일치",
+      "ok": true,
+      "detail": "[('5천만원 미만', '0.6%', '25만원'), ('5천만원 이상 ~ 2억원 미만', '0.5%', '80만원'), ('2억원 이상 ~ 9억원 미만', '0.4%', '-'), ('9억원 이상 ~ 12억원 미만', '0.5%', '-'), ('12억원 이상 ~ 15억원 미만', '0.6%', '-'), ('15억원 이상', '0.7%', '-')]"
+    },
+    {
+      "id": "rates.lease_table",
+      "name": "임대차 요율표 6구간 값 공식 별표 1과 일치",
+      "ok": true,
+      "detail": "[('5천만원 미만', '0.5%', '20만원'), ('5천만원 이상 ~ 1억원 미만', '0.4%', '30만원'), ('1억원 이상 ~ 6억원 미만', '0.3%', '-'), ('6억원 이상 ~ 12억원 미만', '0.4%', '-'), ('12억원 이상 ~ 15억원 미만', '0.5%', '-'), ('15억원 이상', '0.6%', '-')]"
+    },
+    {
+      "id": "slots.paidKit_active",
+      "name": "AI 부수익 진단기 배너 활성 상태 (slot-state=active)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.paidKit_cta",
+      "name": "진단기 CTA: URL·문구·target=_blank·rel=noopener",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/ai-income-finder/ | noopener"
+    },
+    {
+      "id": "slots.paidKit_copy",
+      "name": "진단기 배너 배지·제목 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.coupang_off",
+      "name": "쿠팡 배너는 기본 비활성(hidden · slot-state=off · 내용 없음)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "calc.sale.low",
+      "name": "매매 3천만원 — 0.6% (한도 미적용)",
+      "ok": true,
+      "detail": "180000원"
+    },
+    {
+      "id": "calc.sale.low-cap",
+      "name": "매매 4,999만원 — 0.6% 산출 후 25만원 한도",
+      "ok": true,
+      "detail": "250000원"
+    },
+    {
+      "id": "calc.sale.cap-edge-under",
+      "name": "매매 4,100만원 — 24만 6천원 (한도 이하)",
+      "ok": true,
+      "detail": "246000원"
+    },
+    {
+      "id": "calc.sale.cap-edge-hit",
+      "name": "매매 4,200만원 — 25만 2천원 → 25만원 한도",
+      "ok": true,
+      "detail": "250000원"
+    },
+    {
+      "id": "calc.sale.b1-low",
+      "name": "매매 5,000만원 — 0.5% 구간 시작",
+      "ok": true,
+      "detail": "250000원"
+    },
+    {
+      "id": "calc.sale.b1-1eok",
+      "name": "매매 1억원 — 0.5% = 50만원",
+      "ok": true,
+      "detail": "500000원"
+    },
+    {
+      "id": "calc.sale.b1-cap-under",
+      "name": "매매 1억 5,999만원 — 79만 9,950원 (한도 80만 미만)",
+      "ok": true,
+      "detail": "799950원"
+    },
+    {
+      "id": "calc.sale.b1-cap-exact",
+      "name": "매매 1억 6,000만원 — 정확히 80만원",
+      "ok": true,
+      "detail": "800000원"
+    },
+    {
+      "id": "calc.sale.b1-cap-hit",
+      "name": "매매 1억 9,999만원 — 99만 9,950원 → 80만원 한도",
+      "ok": true,
+      "detail": "800000원"
+    },
+    {
+      "id": "calc.sale.b2-start",
+      "name": "매매 2억원 — 0.4% 구간 시작",
+      "ok": true,
+      "detail": "800000원"
+    },
+    {
+      "id": "calc.sale.b2-3eok",
+      "name": "매매 3억원 — 0.4% = 120만원",
+      "ok": true,
+      "detail": "1200000원"
+    },
+    {
+      "id": "calc.sale.b2-6eok",
+      "name": "매매 6억원 — 0.4% = 240만원",
+      "ok": true,
+      "detail": "2400000원"
+    },
+    {
+      "id": "calc.sale.b2-default",
+      "name": "매매 8억 5,000만원 — 0.4% = 340만원",
+      "ok": true,
+      "detail": "3400000원"
+    },
+    {
+      "id": "calc.sale.b2-end",
+      "name": "매매 8억 9,999만원 — 0.4% = 359만 9,960원",
+      "ok": true,
+      "detail": "3599960원"
+    },
+    {
+      "id": "calc.sale.b3-start",
+      "name": "매매 9억원 — 0.5% 구간 시작",
+      "ok": true,
+      "detail": "4500000원"
+    },
+    {
+      "id": "calc.sale.b3-10eok",
+      "name": "매매 10억원 — 0.5% = 500만원",
+      "ok": true,
+      "detail": "5000000원"
+    },
+    {
+      "id": "calc.sale.b3-end",
+      "name": "매매 11억 9,999만원 — 0.5% = 599만 9,950원",
+      "ok": true,
+      "detail": "5999950원"
+    },
+    {
+      "id": "calc.sale.b4-start",
+      "name": "매매 12억원 — 0.6% 구간 시작",
+      "ok": true,
+      "detail": "7200000원"
+    },
+    {
+      "id": "calc.sale.b4-13eok",
+      "name": "매매 13억원 — 0.6% = 780만원",
+      "ok": true,
+      "detail": "7800000원"
+    },
+    {
+      "id": "calc.sale.b4-end",
+      "name": "매매 14억 9,999만원 — 0.6% = 899만 9,940원",
+      "ok": true,
+      "detail": "8999940원"
+    },
+    {
+      "id": "calc.sale.b5-start",
+      "name": "매매 15억원 — 0.7% 구간 시작",
+      "ok": true,
+      "detail": "10500000원"
+    },
+    {
+      "id": "calc.sale.b5-20eok",
+      "name": "매매 20억원 — 0.7% = 1,400만원",
+      "ok": true,
+      "detail": "14000000원"
+    },
+    {
+      "id": "calc.sale.b5-50eok",
+      "name": "매매 50억원 — 0.7% = 3,500만원",
+      "ok": true,
+      "detail": "35000000원"
+    },
+    {
+      "id": "calc.sale.zero",
+      "name": "매매 0원 — 입력 오류",
+      "ok": true,
+      "detail": "error=매매가(거래금액)를 입력해 주세요."
+    },
+    {
+      "id": "calc.sale.empty",
+      "name": "매매 금액 미입력 — 입력 오류",
+      "ok": true,
+      "detail": "error=매매가(거래금액)를 입력해 주세요."
+    },
+    {
+      "id": "calc.lease.3000",
+      "name": "전세 3,000만원 — 0.5% = 15만원",
+      "ok": true,
+      "detail": "150000원"
+    },
+    {
+      "id": "calc.lease.4999-cap",
+      "name": "전세 4,999만원 — 24만 9,950원 → 20만원 한도",
+      "ok": true,
+      "detail": "200000원"
+    },
+    {
+      "id": "calc.lease.4000-cap-edge",
+      "name": "전세 4,000만원 — 정확히 20만원 (한도)",
+      "ok": true,
+      "detail": "200000원"
+    },
+    {
+      "id": "calc.lease.5000",
+      "name": "전세 5,000만원 — 0.4% = 20만원",
+      "ok": true,
+      "detail": "200000원"
+    },
+    {
+      "id": "calc.lease.7500",
+      "name": "전세 7,500만원 — 0.4% = 30만원",
+      "ok": true,
+      "detail": "300000원"
+    },
+    {
+      "id": "calc.lease.9999-cap",
+      "name": "전세 9,999만원 — 39만 9,960원 → 30만원 한도",
+      "ok": true,
+      "detail": "300000원"
+    },
+    {
+      "id": "calc.lease.1eok",
+      "name": "전세 1억원 — 0.3% = 30만원",
+      "ok": true,
+      "detail": "300000원"
+    },
+    {
+      "id": "calc.lease.3eok",
+      "name": "전세 3억원 — 0.3% = 90만원",
+      "ok": true,
+      "detail": "900000원"
+    },
+    {
+      "id": "calc.lease.5eok",
+      "name": "전세 5억원 — 0.3% = 150만원",
+      "ok": true,
+      "detail": "1500000원"
+    },
+    {
+      "id": "calc.lease.59999",
+      "name": "전세 5억 9,999만원 — 0.3% = 179만 9,970원",
+      "ok": true,
+      "detail": "1799970원"
+    },
+    {
+      "id": "calc.lease.6eok",
+      "name": "전세 6억원 — 0.4% 구간 시작",
+      "ok": true,
+      "detail": "2400000원"
+    },
+    {
+      "id": "calc.lease.9eok",
+      "name": "전세 9억원 — 0.4% = 360만원",
+      "ok": true,
+      "detail": "3600000원"
+    },
+    {
+      "id": "calc.lease.12eok",
+      "name": "전세 12억원 — 0.5% 구간 시작",
+      "ok": true,
+      "detail": "6000000원"
+    },
+    {
+      "id": "calc.lease.13eok",
+      "name": "전세 13억원 — 0.5% = 650만원",
+      "ok": true,
+      "detail": "6500000원"
+    },
+    {
+      "id": "calc.lease.15eok",
+      "name": "전세 15억원 — 0.6% 구간 시작",
+      "ok": true,
+      "detail": "9000000원"
+    },
+    {
+      "id": "calc.lease.20eok",
+      "name": "전세 20억원 — 0.6% = 1,200만원",
+      "ok": true,
+      "detail": "12000000원"
+    },
+    {
+      "id": "calc.wolse.500-40",
+      "name": "월세 보증금 500만·월 40만 — 4,500만(<5천만) → ×70 = 3,300만 → 0.5% = 165,000원",
+      "ok": true,
+      "detail": "165000원"
+    },
+    {
+      "id": "calc.wolse.1000-39",
+      "name": "월세 보증금 1,000만·월 39만 — 4,900만 → ×70 = 3,730만 → 186,500원",
+      "ok": true,
+      "detail": "186500원"
+    },
+    {
+      "id": "calc.wolse.1000-40",
+      "name": "월세 보증금 1,000만·월 40만 — 정확히 5,000만 → ×100 유지 → 0.4% = 20만원",
+      "ok": true,
+      "detail": "200000원"
+    },
+    {
+      "id": "calc.wolse.1000-50",
+      "name": "월세 보증금 1,000만·월 50만 — 6,000만 → 0.4% = 24만원",
+      "ok": true,
+      "detail": "240000원"
+    },
+    {
+      "id": "calc.wolse.2000-70",
+      "name": "월세 보증금 2,000만·월 70만 — 9,000만 → 36만원 → 한도 30만원",
+      "ok": true,
+      "detail": "300000원"
+    },
+    {
+      "id": "calc.wolse.5000-80",
+      "name": "월세 보증금 5,000만·월 80만 — 1억 3,000만 → 0.3% = 39만원",
+      "ok": true,
+      "detail": "390000원"
+    },
+    {
+      "id": "calc.wolse.10000-100",
+      "name": "월세 보증금 1억·월 100만 — 2억 → 0.3% = 60만원",
+      "ok": true,
+      "detail": "600000원"
+    },
+    {
+      "id": "calc.wolse.30000-150",
+      "name": "월세 보증금 3억·월 150만 — 4억 5,000만 → 0.3% = 135만원",
+      "ok": true,
+      "detail": "1350000원"
+    },
+    {
+      "id": "calc.wolse.80000-150",
+      "name": "월세 보증금 8억·월 150만 — 9억 5,000만 → 0.4% = 380만원",
+      "ok": true,
+      "detail": "3800000원"
+    },
+    {
+      "id": "calc.wolse.0-30",
+      "name": "월세 보증금 0·월 30만 — 3,000만(<5천만) → ×70 = 2,100만 → 0.5% = 105,000원",
+      "ok": true,
+      "detail": "105000원"
+    },
+    {
+      "id": "calc.wolse.4500-5",
+      "name": "월세 보증금 4,500만·월 5만 — 정확히 5,000만 → ×100 → 20만원",
+      "ok": true,
+      "detail": "200000원"
+    },
+    {
+      "id": "calc.wolse.4500-6",
+      "name": "월세 보증금 4,500만·월 6만 — 5,100만 → ×100 유지 → 0.4% = 20만 4,000원",
+      "ok": true,
+      "detail": "204000원"
+    },
+    {
+      "id": "calc.wolse.4899-1",
+      "name": "월세 보증금 4,899만·월 1만 — 4,999만 → ×70 = 4,969만 → 0.5% = 24만 8,450원",
+      "ok": true,
+      "detail": "200000원"
+    },
+    {
+      "id": "calc.wolse.4900-1",
+      "name": "월세 보증금 4,900만·월 1만 — 정확히 5,000만 → ×100 → 20만원",
+      "ok": true,
+      "detail": "200000원"
+    },
+    {
+      "id": "calc.wolse.800-50",
+      "name": "월세 보증금 800만·월 50만 — 5,800만 → 0.4% = 23만 2,000원",
+      "ok": true,
+      "detail": "232000원"
+    },
+    {
+      "id": "calc.wolse.zero",
+      "name": "월세 보증금 0·월세 0 — 입력 오류",
+      "ok": true,
+      "detail": "error=보증금과 월세를 입력해 주세요."
+    },
+    {
+      "id": "calc.wolse.rent-empty",
+      "name": "월세 미입력 — 입력 오류",
+      "ok": true,
+      "detail": "error=보증금과 월세를 입력해 주세요."
+    },
+    {
+      "id": "calc.vat.sale-general",
+      "name": "매매 8.5억 · 일반과세 10%",
+      "ok": true,
+      "detail": "3400000원"
+    },
+    {
+      "id": "calc.vat.sale-simple",
+      "name": "매매 8.5억 · 간이과세 4%",
+      "ok": true,
+      "detail": "3400000원"
+    },
+    {
+      "id": "calc.vat.sale-cap-simple",
+      "name": "매매 4,999만(한도 25만) · 간이과세 4% → 1만원",
+      "ok": true,
+      "detail": "250000원"
+    },
+    {
+      "id": "calc.vat.lease-general",
+      "name": "전세 3,000만(15만원) · 일반과세 10% → 1만 5천원",
+      "ok": true,
+      "detail": "150000원"
+    },
+    {
+      "id": "calc.vat.lease-simple",
+      "name": "전세 3,000만(15만원) · 간이과세 4% → 6,000원",
+      "ok": true,
+      "detail": "150000원"
+    },
+    {
+      "id": "calc.vat.sale-low-simple",
+      "name": "매매 3,000만(18만원) · 간이과세 4% → 7,200원",
+      "ok": true,
+      "detail": "180000원"
+    },
+    {
+      "id": "calc.vat.wolse-general",
+      "name": "월세 1,000/39(186,500원) · 일반과세 10% → 18,650원",
+      "ok": true,
+      "detail": "186500원"
+    },
+    {
+      "id": "calc.neg.sale-under",
+      "name": "매매 8.5억 · 협의 요율 0.3% (상한 0.4% 이하)",
+      "ok": true,
+      "detail": "2550000원"
+    },
+    {
+      "id": "calc.neg.sale-equal",
+      "name": "매매 8.5억 · 협의 요율 0.4% (상한과 동일)",
+      "ok": true,
+      "detail": "3400000원"
+    },
+    {
+      "id": "calc.neg.sale-over",
+      "name": "매매 8.5억 · 협의 요율 0.65% → 상한요율 0.4% 적용",
+      "ok": true,
+      "detail": "3400000원"
+    },
+    {
+      "id": "calc.neg.sale-low-over",
+      "name": "매매 3,000만 · 협의 요율 0.55% → 상한요율 0.6% 이하이므로 그대로 적용",
+      "ok": true,
+      "detail": "165000원"
+    },
+    {
+      "id": "calc.neg.lease-9eok",
+      "name": "전세 9억 · 협의 요율 0.35% (상한 0.4% 이하)",
+      "ok": true,
+      "detail": "3150000원"
+    },
+    {
+      "id": "calc.neg.lease-cap",
+      "name": "전세 9,000만 · 협의 요율 0.39% → 35만 1,000원 → 한도 30만원",
+      "ok": true,
+      "detail": "300000원"
+    },
+    {
+      "id": "calc.neg.sale-1eok-over",
+      "name": "매매 1억 · 협의 요율 0.65% → 상한 0.5% 적용",
+      "ok": true,
+      "detail": "500000원"
+    },
+    {
+      "id": "calc.neg.zero-ignored",
+      "name": "매매 8.5억 · 협의 요율 0 입력 → 상한요율 적용",
+      "ok": true,
+      "detail": "3400000원"
+    },
+    {
+      "id": "cv.to_wolse_basic",
+      "name": "전세→월세: 5억/5천, 5.25% → 월 1,968,750원",
+      "ok": true,
+      "detail": "{'ok': True, 'monthly': 1968750, 'annual': 23625000, 'overCap': False, 'ratePct': 5.25}"
+    },
+    {
+      "id": "cv.to_wolse_3eok",
+      "name": "전세→월세: 3억/3천, 5.0% → 월 1,125,000원",
+      "ok": true,
+      "detail": "{'ok': True, 'monthly': 1125000, 'annual': 13500000, 'overCap': False, 'ratePct': 5}"
+    },
+    {
+      "id": "cv.to_wolse_overcap",
+      "name": "전세→월세: 전환율 7% → 법정 상한 5.25% 초과 표시",
+      "ok": true,
+      "detail": "{'ok': True, 'monthly': 2625000, 'annual': 31500000, 'overCap': True, 'ratePct': 7}"
+    },
+    {
+      "id": "cv.to_rate_basic",
+      "name": "월세→전환율: 5억/5천, 월 150만 → 4.00%",
+      "ok": true,
+      "detail": "{'ok': True, 'annual': 18000000, 'overCap': False, 'ratePct': 4}"
+    },
+    {
+      "id": "cv.to_rate_overcap",
+      "name": "월세→전환율: 3억/1천, 월 180만 → 7.4483% (상한 초과)",
+      "ok": true,
+      "detail": "{'ok': True, 'annual': 21600000, 'overCap': True, 'ratePct': 7.448275862068964}"
+    },
+    {
+      "id": "cv.error_ge",
+      "name": "월세보증금 ≥ 전세보증금 → 오류",
+      "ok": true,
+      "detail": "{'ok': False, 'error': '월세보증금은 전세보증금보다 작아야 해요.'}"
+    },
+    {
+      "id": "cv.error_rent",
+      "name": "월세 0 → 오류",
+      "ok": true,
+      "detail": "{'ok': False, 'error': '월세를 입력해 주세요.'}"
+    },
+    {
+      "id": "cv.to_rate_overcap_value",
+      "name": "월세→전환율 상한 초과 케이스 값 7.4483%",
+      "ok": true,
+      "detail": "7.448275862068964"
+    },
+    {
+      "id": "hc.default",
+      "name": "주거비: 1000/50/10/0, 대출 0, 24개월 → 월 60만원·연 720만원·총 1,440만원",
+      "ok": true,
+      "detail": "{'ok': True, 'monthly': 600000, 'monthlyInterest': 0, 'yearly': 7200000, 'term': 14400000, 'movein': 10600000}"
+    },
+    {
+      "id": "hc.loan",
+      "name": "주거비: 보증금 대출 1,000만·4.5% → 월 이자 37,500원 포함 637,500원",
+      "ok": true,
+      "detail": "{'ok': True, 'monthly': 637500, 'monthlyInterest': 37500, 'yearly': 7650000, 'term': 15300000, 'movein': 10637500}"
+    },
+    {
+      "id": "hc.loan12",
+      "name": "주거비: 계약 12개월 → 기간 총액 765만원",
+      "ok": true,
+      "detail": "{'ok': True, 'monthly': 637500, 'term': 7650000}"
+    },
+    {
+      "id": "hc.clamp",
+      "name": "주거비: 계약기간 -5 → 24개월로 보정",
+      "ok": true,
+      "detail": "{'ok': True, 'months': 24, 'term': 14400000}"
+    },
+    {
+      "id": "hc.extra",
+      "name": "주거비: 기타 고정비 5만 + 대출 2,000만·3.8% → 월 이자 63,333원",
+      "ok": true,
+      "detail": "{'ok': True, 'monthlyInterest': 63333, 'monthly': 833333}"
+    },
+    {
+      "id": "dom.wolse_70_total",
+      "name": "월세 보증금 1,000만·월 39만 → 상한 186,500원 (×70 적용)",
+      "ok": true,
+      "detail": "18만 6,500원"
+    },
+    {
+      "id": "dom.wolse_70_badge",
+      "name": "월세 × 70 환산 배지 + 5천만원 미만 구간 표시",
+      "ok": true,
+      "detail": "월세 | 월세 × 70 환산 | 5천만원 미만 | 상한요율 0.5% | 한도액 20만원 | 부가세 미포함"
+    },
+    {
+      "id": "dom.wolse_70_rows",
+      "name": "환산 내역: 보증금 10,000,000원 · 월세 390,000원 · 1차 49,000,000원 · 재산정 37,300,000원 · 산출식 37,300,000원 × 0.5% = 186,500원",
+      "ok": true,
+      "detail": "보증금 / 10,000,000원 / 월세 / 390,000원 / 1차 환산 (보증금 + 월세 × 100) / 49,000,000원 / 5천만원 미만 → 재산정 (보증금 + 월세 × 70) / 37,300,000원 / 적용 구간 / 5천만원 미만 / 상한요율 / 0.5% / 한도액 / 2"
+    },
+    {
+      "id": "dom.wolse_70_note",
+      "name": "×70 적용 이유 안내 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.wolse_70_highlight",
+      "name": "요율표 임대차 5천만원 미만 행 강조 (1개)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.wolse_edge_total",
+      "name": "월세 40만 → 정확히 5,000만원(×100) → 0.4% = 20만원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.wolse_edge_badge",
+      "name": "월세 × 100 환산 배지 + 5천만~1억 구간",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.wolse_edge_highlight",
+      "name": "요율표 임대차 5천만~1억 행 강조",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.wolse_vat_general",
+      "name": "월세 20만원 · 일반과세 10% → 부가세 20,000원 · 합계 220,000원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.jeonse",
+      "name": "전세 5억원 · 일반과세 10% → 상한 150만원 · 부가세 15만원 · 합계 165만원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.jeonse_label",
+      "name": "전세 선택 시 보증금 라벨 '전세금(보증금)' · 월세 입력 숨김",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.sale_cap_total",
+      "name": "매매 4,999만원 → 299,940원 산출 → 한도액 25만원 적용",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.sale_cap_badges_note",
+      "name": "한도액 적용 배지 + 안내 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.sale_cap_highlight",
+      "name": "매매 5천만원 미만 행 강조",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.neg_under",
+      "name": "협의 요율 0.3% → 상한 340만원 대신 255만원 적용",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.neg_over",
+      "name": "협의 요율 0.9% 입력 → 상한요율 0.4%로 보정 + 안내",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "url.sync",
+      "name": "입력 변경 시 주소에 공유 파라미터 반영",
+      "ok": true,
+      "detail": "http://127.0.0.1:54469/?type=wolse&deposit=1000&rent=39&vat=none"
+    },
+    {
+      "id": "share.copy_result",
+      "name": "결과 복사 → 클립보드에 계산 요약(월세·환산보증금·186,500원·부가세 별도)",
+      "ok": true,
+      "detail": "toast=결과를 복사했어요. 단톡방·커뮤니티에 붙여넣어 보세요! / clip[:60]=[이사 복비 계산 결과]\n· 거래 유형: 월세\n· 환산보증금: 3,730만원 (보증금 1,000만원 + 월세"
+    },
+    {
+      "id": "share.copy_result_toast",
+      "name": "복사 성공 토스트 표시",
+      "ok": true,
+      "detail": "결과를 복사했어요. 단톡방·커뮤니티에 붙여넣어 보세요!"
+    },
+    {
+      "id": "share.copy_link",
+      "name": "링크 복사 → 배포 URL 기반 공유 링크",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/moving-cost-calc/?type=wolse&deposit=1000&rent=39&vat=none"
+    },
+    {
+      "id": "share.copy_link_exact",
+      "name": "링크 복사 클립보드 값이 배포 URL + 파라미터와 정확히 일치",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/moving-cost-calc/?type=wolse&deposit=1000&rent=39&vat=none"
+    },
+    {
+      "id": "share.restore",
+      "name": "공유 링크로 재진입 시 월세·보증금 1,000만·월 39만·과세 none 복원 + 186,500원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.reset",
+      "name": "초기화 → 매매 85000 · 일반과세 기본값 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.cv_default",
+      "name": "전환 계산기 기본(전세→월세 5억/5천·5.25%) → 월 196만 8,750원",
+      "ok": true,
+      "detail": "196만 8,750원"
+    },
+    {
+      "id": "dom.cv_breakdown",
+      "name": "전환 계산기 내역: 차액 4억 5,000만원 · 연간 2,362만 5,000원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.cv_overcap",
+      "name": "전환율 7% 입력 → 법정 상한 5.25% 초과 경고",
+      "ok": true,
+      "detail": "법정 상한 5.25%를 넘어요. 주택임대차보호법 시행령상 전환율 상한을 확인하세요."
+    },
+    {
+      "id": "dom.cv_to_rate",
+      "name": "월세→전환율 모드: 월 150만 → 4.00% · 상한 이내",
+      "ok": true,
+      "detail": "4.00%"
+    },
+    {
+      "id": "dom.cv_to_rate_over",
+      "name": "월 180만 → 4.80% (5.25% 이내) → 월 400만으로 올리면 초과 확인",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.cv_to_rate_over2",
+      "name": "전세 3억·월세보증금 1천·월 180만 → 7.45% 상한 초과 경고",
+      "ok": true,
+      "detail": "7.45% / 법정 상한 5.25%를 넘어요. 주택임대차보호법 시행령상 전환율 상한을 확인하세요."
+    },
+    {
+      "id": "dom.hc_default",
+      "name": "주거비 계산기 기본 → 월 60만원 (월세 50+관리비 10)",
+      "ok": true,
+      "detail": "60만원"
+    },
+    {
+      "id": "dom.hc_loan",
+      "name": "보증금 대출 1,000만·4.5% → 월 이자 37,500원 포함 63만 7,500원 · 연 765만 · 24개월 1,530만",
+      "ok": true,
+      "detail": "월세 / 500,000원 / 관리비 / 100,000원 / 기타 월 고정비 / 0원 / 보증금 대출이자 (10,000,000원 × 4.5% ÷ 12) / 37,500원 / 월 총 주거비 / 637,500원 / 연간 주거비 / 765만원 (7,650,0"
+    },
+    {
+      "id": "dom.hc_months",
+      "name": "계약기간 12개월 → 기간 총액 765만원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "checklist.render",
+      "name": "체크리스트 22항목 · 4그룹 렌더 (계약 전/계약할 때/잔금·입주 전후/입주·이사 후)",
+      "ok": true,
+      "detail": "22항목 / 4그룹 / 0 / 22"
+    },
+    {
+      "id": "checklist.groups",
+      "name": "그룹 제목 4개 정확",
+      "ok": true,
+      "detail": "1 계약 전에 확인해요 | 2 계약할 때 | 3 잔금·입주 전후 | 4 입주·이사 후"
+    },
+    {
+      "id": "checklist.keywords",
+      "name": "등기부등본·확정일자·전입신고·국민주택채권·취득세·대항력 항목 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "checklist.check",
+      "name": "2개 체크 → 2 / 22 · 진행률 9% · 라벨 done",
+      "ok": true,
+      "detail": "2 / 22"
+    },
+    {
+      "id": "checklist.storage",
+      "name": "localStorage에 체크 항목 저장",
+      "ok": true,
+      "detail": "[\"reg-check\",\"move-in-report\"]"
+    },
+    {
+      "id": "checklist.persist",
+      "name": "새로고침 후에도 체크 유지 (2 / 22 · 체크 상태)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "checklist.reset",
+      "name": "초기화 → 0 / 22 · 저장 비움",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.desktop.landing",
+      "name": "desktop 초기 화면 가로 스크롤 0 (1280px)",
+      "ok": true,
+      "detail": "scrollWidth=1280 / inner=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.desktop.faq_open",
+      "name": "desktop FAQ 모두 펼친 상태 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.landing",
+      "name": "mobile 초기 화면 가로 스크롤 0 (390px)",
+      "ok": true,
+      "detail": "scrollWidth=390 / inner=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.faq_open",
+      "name": "mobile FAQ 모두 펼친 상태 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.result_overflow",
+      "name": "모바일 결과 카드 생성 후에도 가로 스크롤 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.mobile.wolse",
+      "name": "모바일 월세 ×70 결과에서도 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.tools",
+      "name": "모바일 보조 계산기 섹션 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390"
+    },
+    {
+      "id": "layout.mobile.checklist",
+      "name": "모바일 체크리스트 섹션 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390"
+    },
+    {
+      "id": "layout.mobile.tap_targets",
+      "name": "모바일 주요 버튼 높이 44px 이상",
+      "ok": true,
+      "detail": "계산 버튼 49px"
+    },
+    {
+      "id": "slots.coupang_active",
+      "name": "쿠팡 배너 활성 시 노출 (slot-state=active)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.coupang_disclosure",
+      "name": "쿠팡 공식 대가성 문구 노출",
+      "ok": true,
+      "detail": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+    },
+    {
+      "id": "slots.coupang_link",
+      "name": "쿠팡 CTA: URL · target=_blank · rel=noopener sponsored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.stack",
+      "name": "AI 진단기 배너와 쿠팡 배너가 위아래 스택(겹침 없음, 진단기 위)",
+      "ok": true,
+      "detail": "kit y=7065 h=153 / coupang y=7232"
+    },
+    {
+      "id": "slots.stack_overflow",
+      "name": "두 배너 활성 상태 데스크톱 가로 스크롤 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "runtime.console",
+      "name": "콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.pageerror",
+      "name": "페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.external",
+      "name": "외부 네트워크 요청 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.failed",
+      "name": "리소스 로드 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "preview.og",
+      "name": "OG 공유 이미지 previews/og.png 생성(1200×630)",
+      "ok": true,
+      "detail": "174091 bytes"
+    }
+  ]
+}

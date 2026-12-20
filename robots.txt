@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://koreansumilim.github.io/moving-cost-calc/sitemap.xml
