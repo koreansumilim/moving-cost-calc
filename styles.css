@@ -2049,59 +2049,96 @@ fieldset {
 }
 
 /* ==========================================================================
-   중간 쿠팡 추천 카드 (결과 카드 바로 아래 — 은은한 살구빛 미니 카드)
+   중간 쿠팡 추천 카드 — 사이트 톤에 맞춘 '팁 카드'
+   ( 입력 폼 바로 아래 · 첫 로드부터 항상 노출 · 카드 전체가 링크 )
    ========================================================================== */
 
-.promo-mid {
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 16px;
-  padding: 15px 17px;
-  border-radius: 18px;
-  border: 1px solid #F0D9C6;
-  background: linear-gradient(125deg, #FFFAF4 0%, #FFFEFB 70%);
-  box-shadow: none;
+.calc-input-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
 }
 
-.promo-mid .promo-badge {
+.coupang-mid-slot {
+  min-width: 0;
+}
+
+.tip-pick {
+  display: block;
+  padding: 18px 20px 14px;
+  border-radius: 20px;
+  border: 1px solid #F0D7C2;
+  background: linear-gradient(160deg, #FFFBF5 0%, #FDF1E5 100%);
+  box-shadow: var(--shadow-soft);
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+
+.tip-pick:hover {
+  border-color: #E3B58E;
+  box-shadow: 0 16px 32px -22px rgba(96, 70, 48, 0.48);
+  transform: translateY(-1px);
+}
+
+.tip-pick:focus-visible {
+  outline: 3px solid var(--rose-deep);
+  outline-offset: 2px;
+}
+
+.tip-pick-kicker {
+  display: block;
   margin-bottom: 5px;
-  padding: 2px 9px;
-  font-size: 0.69rem;
-}
-
-.promo-mid .promo-title {
-  font-size: 0.95rem;
-  line-height: 1.45;
-}
-
-.promo-mid .promo-desc {
-  margin-top: 2px;
-  font-size: 0.81rem;
-  line-height: 1.55;
-}
-
-.promo-mid .promo-disclosure {
-  margin-top: 6px;
-  font-size: 0.7rem;
-  line-height: 1.45;
-}
-
-.promo-mid .promo-action {
-  flex-direction: row;
-  align-items: center;
-}
-
-.promo-mid .promo-action .btn {
-  padding: 9px 13px;
-  font-size: 0.82rem;
-  border-radius: 11px;
-  background: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
   color: var(--apricot-deep);
-  border: 1.5px solid #EAC5A4;
 }
 
-.promo-mid .promo-action .btn:hover {
-  background: var(--apricot-soft);
+.tip-pick-title {
+  display: block;
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.tip-pick-desc {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  line-height: 1.62;
+  color: var(--ink-2);
+}
+
+.tip-pick-more {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--apricot-deep);
+}
+
+.tip-pick:hover .tip-pick-more,
+.tip-pick:focus-visible .tip-pick-more {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tip-pick-foot {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #988E83;
+}
+
+.tip-pick-partner {
+  margin-right: 5px;
+  font-weight: 600;
 }
 
 /* ==========================================================================

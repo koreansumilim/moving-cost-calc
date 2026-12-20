@@ -15,7 +15,8 @@
 
    3) 쿠팡 파트너스 배너 슬롯 — coupangMidBanner(중간) · coupangBanner(하단)
       - 2026-12-20 쿠팡 파트너스 단축 링크 연결로 라이브 활성 (대표님·1팀 전달).
-      - coupangMidBanner — 계산 결과 카드 바로 아래에 노출되는 은은한 추천 카드.
+      - coupangMidBanner — 입력 폼 바로 아래에 첫 로드부터 항상 노출되는 팁 카드.
+        (사이트 팔레트에 맞춘 네이티브 카드 · 카드 전체가 링크 · 아래에 조용한 쿠팡 파트너스 고지 문구)
       - coupangBanner — 페이지 하단에 노출되는 배너.
       - enabled: true + url 입력 시 노출되고, disclosure(공식 대가성 문구)가 함께 표시됩니다.
       - 비어 있으면(enabled:false 또는 url 없음) 슬롯 자체가 숨겨집니다.
@@ -49,14 +50,13 @@ window.MOVING_CALC_CONFIG = {
     rel: 'noopener'
   },
 
-  /* 쿠팡 파트너스 중간 추천 카드 (결과 카드 바로 아래 · 2026-12-20 라이브 활성) */
+  /* 쿠팡 파트너스 중간 추천 카드 (입력 폼 바로 아래 · 첫 로드부터 항상 노출 · 네이티브 팁 카드) */
   coupangMidBanner: {
     enabled: true,
-    badge: '쿠팡 파트너스',
-    title: '이사 준비 필수템 · 두꺼운 이사박스 미리 챙기기',
-    description: '코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 파손 걱정 줄이는 튼튼한 이사 박스',
-    imageUrl: '',
-    ctaLabel: '쿠팡에서 보기',
+    kicker: '💡 이사 준비하며 같이 챙기는 것',
+    title: '이사박스, 막판에 급하게 사지 말고 미리 챙겨 두세요',
+    description: '코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 책·그릇처럼 무거운 짐을 옮길 때 파손 걱정을 줄여 주는 두꺼운 박스예요.',
+    ctaLabel: '이사박스 살펴보기',
     url: 'https://link.coupang.com/a/jCZCu9Ozeu',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   },
