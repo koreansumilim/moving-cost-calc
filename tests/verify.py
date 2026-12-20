@@ -63,9 +63,14 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 
 KST = timezone(timedelta(hours=9))
 OFFICIAL_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-COUPANG_URL = "https://link.coupang.com/a/jCZCu9Ozeu"
-COUPANG_TITLE = "이사 준비 필수템 · 두꺼운 이사박스 미리 챙기기"
-COUPANG_DESC = "코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 파손 걱정 줄이는 튼튼한 이사 박스"
+# 하단 쿠팡 배너 (리벤스 압축팩)
+COUPANG_URL = "https://link.coupang.com/a/jCZDWvHXno"
+COUPANG_TITLE = "이사 온 새집 정리 · 부피 줄이는 압축팩"
+COUPANG_DESC = "리벤스 매직 이불용 밸브형 압축팩 — 이불·겨울옷 부피를 줄여 이사 짐 정리와 계절 보관에 좋아요"
+# 중간 쿠팡 추천 카드 (기존 이사박스 · 결과 카드 바로 아래)
+MID_COUPANG_URL = "https://link.coupang.com/a/jCZCu9Ozeu"
+MID_COUPANG_TITLE = "이사 준비 필수템 · 두꺼운 이사박스 미리 챙기기"
+MID_COUPANG_DESC = "코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 파손 걱정 줄이는 튼튼한 이사 박스"
 
 results = []
 metrics = {}
@@ -557,6 +562,14 @@ def main():
               and AI_FINDER_URL in cfg_text and "주거비 아끼고 부수익 더하기" in cfg_text
               and "퇴근 후 하루 1시간, 나에게 맞는 AI 부수익 루트 1분 진단" in cfg_text
               and "1분 무료 진단 해보기" in cfg_text and "rel: 'noopener'" in cfg_text)
+        cm_block = cfg_text.split("coupangMidBanner:")[1].split("coupangBanner:")[0] if "coupangMidBanner:" in cfg_text else ""
+        check("config.coupang_mid", "config.js coupangMidBanner 라이브 활성(enabled:true) · 지정 제목·설명·단축 링크·공식 대가성 문구 포함",
+              "enabled: true" in cm_block and OFFICIAL_DISCLOSURE in cm_block and "disclosure:" in cm_block
+              and ("title: '" + MID_COUPANG_TITLE + "'") in cm_block
+              and ("description: '" + MID_COUPANG_DESC + "'") in cm_block
+              and ("url: '" + MID_COUPANG_URL + "'") in cm_block
+              and "ctaLabel: '쿠팡에서 보기'" in cm_block,
+              "coupangMidBanner → " + MID_COUPANG_URL)
         cp_block = cfg_text.split("coupangBanner:")[1] if "coupangBanner:" in cfg_text else ""
         check("config.coupang", "config.js coupangBanner 라이브 활성(enabled:true) · 지정 제목·설명·단축 링크·공식 대가성 문구 포함",
               "enabled: true" in cp_block and OFFICIAL_DISCLOSURE in cp_block and "disclosure:" in cp_block
@@ -665,6 +678,25 @@ def main():
                   and page.locator("#coupang-cta").get_attribute("target") == "_blank"
                   and page.locator("#coupang-cta").get_attribute("rel") == "noopener sponsored",
                   f"{COUPANG_URL} | rel={page.locator('#coupang-cta').get_attribute('rel')}")
+            check("slots.coupang_mid_active", "중간 쿠팡 추천 카드 활성(결과 카드 바로 아래) · 지정 제목·설명·공식 대가성 문구·CTA",
+                  page.locator("#coupang-mid-slot").get_attribute("data-slot-state") == "active"
+                  and page.locator("#coupang-mid-slot").is_visible()
+                  and page.locator("#coupang-mid-card").is_visible()
+                  and page.locator("#coupang-mid-disclosure").inner_text().strip() == OFFICIAL_DISCLOSURE
+                  and MID_COUPANG_TITLE in page.locator("#coupang-mid-slot").inner_text()
+                  and MID_COUPANG_DESC in page.locator("#coupang-mid-slot").inner_text()
+                  and "쿠팡 파트너스" in page.locator("#coupang-mid-card .promo-badge").inner_text()
+                  and page.locator("#coupang-mid-cta").inner_text().strip() == "쿠팡에서 보기"
+                  and page.locator("#coupang-mid-cta").get_attribute("href") == MID_COUPANG_URL
+                  and page.locator("#coupang-mid-cta").get_attribute("target") == "_blank"
+                  and page.locator("#coupang-mid-cta").get_attribute("rel") == "noopener sponsored",
+                  f"{MID_COUPANG_URL} | rel={page.locator('#coupang-mid-cta').get_attribute('rel')}")
+            rc_box = page.locator("#result-card").bounding_box()
+            cm_box = page.locator("#coupang-mid-card").bounding_box()
+            check("slots.coupang_mid_position", "중간 쿠팡 카드가 결과 카드 바로 아래(위아래 간격)에 배치",
+                  rc_box and cm_box and cm_box["y"] >= rc_box["y"] + rc_box["height"] - 1
+                  and (cm_box["y"] - (rc_box["y"] + rc_box["height"])) <= 40,
+                  f"result bottom={rc_box['y'] + rc_box['height']:.0f} / mid top={cm_box['y']:.0f}")
 
             # ---------------- 계산 로직: API 대조 ----------------
             cases = pure_cases()
@@ -1058,6 +1090,10 @@ def main():
             mp.wait_for_timeout(250)
             static_header(mp, True)
             layout_checks(mp, "mobile", 390)
+            check("layout.mobile.coupang_mid", "모바일에서도 중간 쿠팡 카드 노출 · 가로 스크롤 0",
+                  mp.locator("#coupang-mid-card").is_visible()
+                  and overflow_info(mp)["docScrollWidth"] <= 390 and not overflow_info(mp)["offenders"],
+                  f"scrollWidth={overflow_info(mp)['docScrollWidth']}")
             check("layout.mobile.result_overflow", "모바일 결과 카드 생성 후에도 가로 스크롤 0",
                   mp.evaluate("() => { const t = document.querySelector('#result-total'); return t.getAttribute('data-won') === '3400000'; }") and overflow_info(mp)["docScrollWidth"] <= 390)
             mp.screenshot(path=os.path.join(PREVIEWS, "mobile_landing.png"))
@@ -1115,6 +1151,20 @@ def main():
             ov_cp = overflow_info(cp)
             check("slots.stack_overflow", "두 배너 활성 상태 데스크톱 가로 스크롤 0", ov_cp["docScrollWidth"] <= 1280 and not ov_cp["offenders"])
             cp.locator(".slot-stack").screenshot(path=os.path.join(PREVIEWS, "slots_stacked.png"))
+            check("slots.coupang_mid_cta_link", "중간 쿠팡 카드 CTA: 지정 단축 URL · target=_blank · rel=noopener sponsored · 공식 대가성 문구",
+                  cp.locator("#coupang-mid-disclosure").inner_text().strip() == OFFICIAL_DISCLOSURE
+                  and cp.locator("#coupang-mid-cta").get_attribute("href") == MID_COUPANG_URL
+                  and cp.locator("#coupang-mid-cta").get_attribute("target") == "_blank"
+                  and cp.locator("#coupang-mid-cta").get_attribute("rel") == "noopener sponsored",
+                  cp.locator("#coupang-mid-cta").get_attribute("href"))
+            mid_box = cp.locator("#coupang-mid-card").bounding_box()
+            rc_box2 = cp.locator("#result-card").bounding_box()
+            check("slots.coupang_mid_above_bottom", "중간 쿠팡 카드는 결과 카드 아래·하단 쿠팡 배너 위(겹침 없음)",
+                  rc_box2 and mid_box and cp_box
+                  and rc_box2["y"] + rc_box2["height"] <= mid_box["y"] + 1
+                  and mid_box["y"] + mid_box["height"] <= cp_box["y"] + 1,
+                  f"result bottom={rc_box2['y'] + rc_box2['height']:.0f} / mid y={mid_box['y']:.0f} h={mid_box['height']:.0f} / bottom y={cp_box['y']:.0f}")
+            cp.locator("#coupang-mid-slot").screenshot(path=os.path.join(PREVIEWS, "coupang_mid_card.png"))
             cctx.close()
 
             # ---------------- 콘솔/에러/외부 요청 ----------------
