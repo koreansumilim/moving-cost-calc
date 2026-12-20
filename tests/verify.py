@@ -495,6 +495,8 @@ def main():
         check("seo.sitemap", "sitemap.xml 200 · 유효 XML · loc = 배포 URL", ok_sm, str(locs))
 
         check("seo.canonical", "canonical = 배포 URL", f'<link rel="canonical" href="{DEPLOY_URL}">' in html)
+        check("seo.verify_meta", "Google 서치 콘솔 소유권 확인 메타 태그 존재", '<meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />' in html)
+        check("design.eyebrow_2027", "히어로 배지에 2027년 기준 현행 법정 요율 명시", "2027년 기준 현행 법정 요율 (2021.10.19 개정 유지)" in html)
         og_checks = [
             ('property="og:type" content="website"', "og:type=website"),
             ('property="og:locale" content="ko_KR"', "og:locale=ko_KR"),
