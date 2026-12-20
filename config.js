@@ -14,9 +14,10 @@
       - 쿠팡 배너 슬롯과는 위아래 스택 레이아웃으로 겹치지 않게 배치됩니다.
 
    3) 쿠팡 파트너스 배너 슬롯 — coupangBanner
+      - 2026-12-20 쿠팡 파트너스 단축 링크 연결로 라이브 활성 (대표님·1팀 전달).
       - enabled: true + url 입력 시 페이지 하단에 배너가 표시되고,
         disclosure(공식 대가성 문구)가 함께 노출됩니다.
-      - 기본값은 enabled: false (비어 있으면 슬롯 자체가 숨겨집니다).
+      - 비어 있으면(enabled:false 또는 url 없음) 슬롯 자체가 숨겨집니다.
       - 링크는 새 창(target="_blank", rel="noopener sponsored")으로 열립니다.
       - 공식 문구: "이 포스팅은 쿠팡 파트너스 활동의 일환으로,
         이에 따른 일정액의 수수료를 제공받습니다."
@@ -47,15 +48,15 @@ window.MOVING_CALC_CONFIG = {
     rel: 'noopener'
   },
 
-  /* 쿠팡 파트너스 배너 슬롯 (기본 비활성 — enabled:true + url 입력 시 노출) */
+  /* 쿠팡 파트너스 배너 슬롯 (2026-12-20 라이브 활성 · 공식 대가성 문구 포함) */
   coupangBanner: {
-    enabled: false,
+    enabled: true,
     badge: '쿠팡 파트너스',
-    title: '이사 준비물, 쿠팡에서 한 번에 보기',
-    description: '박스·테이프·완충재·정리용품 등 이사 필수템',
+    title: '이사 준비 필수템 · 두꺼운 이사박스 미리 챙기기',
+    description: '코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 파손 걱정 줄이는 튼튼한 이사 박스',
     imageUrl: '',
     ctaLabel: '쿠팡에서 보기',
-    url: '',
+    url: 'https://link.coupang.com/a/jCZCu9Ozeu',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   }
 };

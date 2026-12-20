@@ -24,8 +24,8 @@
      - 결과 복사·링크 복사·공유 링크 재진입 복원
      - 전환 계산기·총 주거비 계산기 DOM 동작
      - 체크리스트 22항목 렌더·체크·localStorage 유지·초기화
-     - config.js: paidKit(활성·AI 부수익 진단기) / coupangBanner(기본 비활성·공식 대가성 문구),
-       라우트 가로채기로 coupang 활성 시 스택 노출·rel="noopener sponsored" 확인
+     - config.js: paidKit(활성·AI 부수익 진단기) / coupangBanner(라이브 활성·1팀 전달 단축 링크·공식 대가성 문구),
+       스택 노출·rel="noopener sponsored" 확인
      - 모바일 390px · 데스크톱 1280px 가로 스크롤 0 (초기·결과·체크리스트·FAQ 펼침)
      - 콘솔 에러 / 페이지 에러 / 실패 요청 / 외부 네트워크 요청 0
   3) 스크린샷(previews/landing.png, result.png, mobile_landing.png, mobile_result.png 등)과
@@ -63,6 +63,9 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 
 KST = timezone(timedelta(hours=9))
 OFFICIAL_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+COUPANG_URL = "https://link.coupang.com/a/jCZCu9Ozeu"
+COUPANG_TITLE = "이사 준비 필수템 · 두꺼운 이사박스 미리 챙기기"
+COUPANG_DESC = "코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 파손 걱정 줄이는 튼튼한 이사 박스"
 
 results = []
 metrics = {}
@@ -555,8 +558,14 @@ def main():
               and "퇴근 후 하루 1시간, 나에게 맞는 AI 부수익 루트 1분 진단" in cfg_text
               and "1분 무료 진단 해보기" in cfg_text and "rel: 'noopener'" in cfg_text)
         cp_block = cfg_text.split("coupangBanner:")[1] if "coupangBanner:" in cfg_text else ""
-        check("config.coupang", "config.js coupangBanner 기본 enabled:false · 공식 대가성 문구 포함",
-              "enabled: false" in cp_block and OFFICIAL_DISCLOSURE in cp_block and "disclosure:" in cp_block and "rel" not in cp_block.lower().split("disclosure")[0][-40:])
+        check("config.coupang", "config.js coupangBanner 라이브 활성(enabled:true) · 지정 제목·설명·단축 링크·공식 대가성 문구 포함",
+              "enabled: true" in cp_block and OFFICIAL_DISCLOSURE in cp_block and "disclosure:" in cp_block
+              and ("title: '" + COUPANG_TITLE + "'") in cp_block
+              and ("description: '" + COUPANG_DESC + "'") in cp_block
+              and ("url: '" + COUPANG_URL + "'") in cp_block
+              and "ctaLabel: '쿠팡에서 보기'" in cp_block
+              and "rel" not in cp_block.lower().split("disclosure")[0][-40:],
+              "coupangBanner → " + COUPANG_URL)
 
         # ---------------- Playwright ----------------
         with sync_playwright() as p:
@@ -644,10 +653,18 @@ def main():
                   f"{cta.get_attribute('href')} | {cta.get_attribute('rel')}")
             kit_text = page.locator("#paid-kit-slot").inner_text()
             check("slots.paidKit_copy", "진단기 배너 배지·제목 문구", all(t in kit_text for t in ["주거비 아끼고 부수익 더하기", "퇴근 후 하루 1시간, 나에게 맞는 AI 부수익 루트 1분 진단"]))
-            check("slots.coupang_off", "쿠팡 배너는 기본 비활성(hidden · slot-state=off · 내용 없음)",
-                  page.locator("#coupang-banner-slot").get_attribute("data-slot-state") == "off"
-                  and not page.locator("#coupang-banner-slot").is_visible()
-                  and page.locator("#coupang-banner-slot").inner_html() == "")
+            check("slots.coupang_active", "쿠팡 배너 활성 상태(slot-state=active · 노출) · 지정 제목·설명·공식 대가성 문구·CTA",
+                  page.locator("#coupang-banner-slot").get_attribute("data-slot-state") == "active"
+                  and page.locator("#coupang-banner-slot").is_visible()
+                  and page.locator("#coupang-banner").is_visible()
+                  and page.locator("#coupang-disclosure").inner_text().strip() == OFFICIAL_DISCLOSURE
+                  and COUPANG_TITLE in page.locator("#coupang-banner-slot").inner_text()
+                  and COUPANG_DESC in page.locator("#coupang-banner-slot").inner_text()
+                  and page.locator("#coupang-cta").inner_text().strip() == "쿠팡에서 보기"
+                  and page.locator("#coupang-cta").get_attribute("href") == COUPANG_URL
+                  and page.locator("#coupang-cta").get_attribute("target") == "_blank"
+                  and page.locator("#coupang-cta").get_attribute("rel") == "noopener sponsored",
+                  f"{COUPANG_URL} | rel={page.locator('#coupang-cta').get_attribute('rel')}")
 
             # ---------------- 계산 로직: API 대조 ----------------
             cases = pure_cases()
@@ -1076,26 +1093,20 @@ def main():
             btn_h = mp.locator("#calc-submit").bounding_box()["height"]
             check("layout.mobile.tap_targets", "모바일 주요 버튼 높이 44px 이상", btn_h >= 44, f"계산 버튼 {btn_h:.0f}px")
 
-            # ---------------- 쿠팡 배너 활성(가로채기) 스택 테스트 ----------------
-            mod_cfg = re.sub(r"(coupangBanner:\s*\{\s*)enabled:\s*false", r"\1enabled: true", cfg_text, count=1)
-            mod_cfg = re.sub(r"(coupangBanner:\s*\{[\s\S]*?)url:\s*''", r"\1url: 'https://link.coupang.com/a/EXAMPLE'", mod_cfg, count=1)
+            # ---------------- 쿠팡 배너 스택 테스트 (기본 config.js 활성 상태) ----------------
             cctx = browser.new_context(viewport={"width": 1280, "height": 900})
             ctracker = ConsoleTracker(base_origin)
             cp = cctx.new_page()
             ctracker.attach(cp, "coupang")
-            cp.route("**/config.js", lambda route: route.fulfill(status=200, content_type="application/javascript; charset=utf-8", body=mod_cfg))
             cp.goto(base, wait_until="load")
             cp.wait_for_timeout(250)
             static_header(cp, True)
-            check("slots.coupang_active", "쿠팡 배너 활성 시 노출 (slot-state=active)",
-                  cp.locator("#coupang-banner-slot").get_attribute("data-slot-state") == "active"
-                  and cp.locator("#coupang-banner").is_visible())
-            check("slots.coupang_disclosure", "쿠팡 공식 대가성 문구 노출",
-                  cp.locator("#coupang-disclosure").inner_text().strip() == OFFICIAL_DISCLOSURE, cp.locator("#coupang-disclosure").inner_text())
-            check("slots.coupang_link", "쿠팡 CTA: URL · target=_blank · rel=noopener sponsored",
-                  cp.locator("#coupang-cta").get_attribute("href") == "https://link.coupang.com/a/EXAMPLE"
+            check("slots.coupang_cta_link", "쿠팡 CTA: 지정 단축 URL · target=_blank · rel=noopener sponsored · 공식 대가성 문구",
+                  cp.locator("#coupang-disclosure").inner_text().strip() == OFFICIAL_DISCLOSURE
+                  and cp.locator("#coupang-cta").get_attribute("href") == COUPANG_URL
                   and cp.locator("#coupang-cta").get_attribute("target") == "_blank"
-                  and cp.locator("#coupang-cta").get_attribute("rel") == "noopener sponsored")
+                  and cp.locator("#coupang-cta").get_attribute("rel") == "noopener sponsored",
+                  cp.locator("#coupang-cta").get_attribute("href"))
             kit_box = cp.locator("#paid-kit-card").bounding_box()
             cp_box = cp.locator("#coupang-banner").bounding_box()
             check("slots.stack", "AI 진단기 배너와 쿠팡 배너가 위아래 스택(겹침 없음, 진단기 위)",
