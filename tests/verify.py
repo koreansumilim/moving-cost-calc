@@ -64,11 +64,11 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 KST = timezone(timedelta(hours=9))
 OFFICIAL_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 # 하단 쿠팡 배너 (리벤스 압축팩)
-COUPANG_URL = "https://link.coupang.com/a/jCZDWvHXno"
+COUPANG_URL = "https://link.coupang.com/a/jCZDWvHXno?subid=webtool"
 COUPANG_TITLE = "이사 온 새집 정리 · 부피 줄이는 압축팩"
 COUPANG_DESC = "리벤스 매직 이불용 밸브형 압축팩 — 이불·겨울옷 부피를 줄여 이사 짐 정리와 계절 보관에 좋아요"
 # 중간 쿠팡 추천 카드 (이사박스 · 입력 폼 바로 아래 네이티브 팁 카드)
-MID_COUPANG_URL = "https://link.coupang.com/a/jCZCu9Ozeu"
+MID_COUPANG_URL = "https://link.coupang.com/a/jCZCu9Ozeu?subid=webtool"
 MID_COUPANG_KICKER = "💡 이사 준비하며 같이 챙기는 것"
 MID_COUPANG_TITLE = "이사박스, 막판에 급하게 사지 말고 미리 챙겨 두세요"
 MID_COUPANG_DESC = "코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 책·그릇처럼 무거운 짐을 옮길 때 파손 걱정을 줄여 주는 두꺼운 박스예요."

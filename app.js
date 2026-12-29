@@ -988,7 +988,7 @@
               '<p class="promo-disclosure" id="coupang-disclosure">' + escapeHtml(cp.disclosure || '') + '</p>' +
             '</div>' +
             '<div class="promo-action">' +
-              '<a class="btn btn-primary" id="coupang-cta" href="' + escapeHtml(cp.url) + '" target="_blank" rel="noopener sponsored">' + escapeHtml(cp.ctaLabel || '보러 가기') + '</a>' +
+              '<a class="btn btn-primary" id="coupang-cta" href="' + escapeHtml(cp.url) + '" target="_blank" rel="noopener sponsored" data-goatcounter-click="coupang:moving-cost-calc-bottom">' + escapeHtml(cp.ctaLabel || '보러 가기') + '</a>' +
             '</div>' +
           '</aside>';
       } else {
@@ -1008,7 +1008,7 @@
         cmSlot.hidden = false;
         cmSlot.setAttribute('data-slot-state', 'active');
         cmSlot.innerHTML =
-          '<a class="tip-pick" id="coupang-mid-card" href="' + escapeHtml(cm.url) + '" target="_blank" rel="noopener sponsored">' +
+          '<a class="tip-pick" id="coupang-mid-card" href="' + escapeHtml(cm.url) + '" target="_blank" rel="noopener sponsored" data-goatcounter-click="coupang:moving-cost-calc-mid">' +
             (cm.kicker ? '<span class="tip-pick-kicker">' + escapeHtml(cm.kicker) + '</span>' : '') +
             '<span class="tip-pick-title">' + escapeHtml(cm.title || '') + '</span>' +
             '<span class="tip-pick-desc">' + escapeHtml(cm.description || '') + '</span>' +

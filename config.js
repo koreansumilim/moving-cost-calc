@@ -57,7 +57,7 @@ window.MOVING_CALC_CONFIG = {
     title: '이사박스, 막판에 급하게 사지 말고 미리 챙겨 두세요',
     description: '코멧 두꺼운 이사박스 3T 3호~7호 5개입 — 책·그릇처럼 무거운 짐을 옮길 때 파손 걱정을 줄여 주는 두꺼운 박스예요.',
     ctaLabel: '이사박스 살펴보기',
-    url: 'https://link.coupang.com/a/jCZCu9Ozeu',
+    url: 'https://link.coupang.com/a/jCZCu9Ozeu?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   },
 
@@ -69,7 +69,7 @@ window.MOVING_CALC_CONFIG = {
     description: '리벤스 매직 이불용 밸브형 압축팩 — 이불·겨울옷 부피를 줄여 이사 짐 정리와 계절 보관에 좋아요',
     imageUrl: '',
     ctaLabel: '쿠팡에서 보기',
-    url: 'https://link.coupang.com/a/jCZDWvHXno',
+    url: 'https://link.coupang.com/a/jCZDWvHXno?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   }
 };
